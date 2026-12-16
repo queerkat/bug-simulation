@@ -1,5 +1,5 @@
 import Utilities as util
-global map
+global Map
 class bug():
   def __init__(self, posx, posy, health, maxHealth, hunger, efficiency, baseToProcreate, speed, weight, mutability):
     self.posx, self.posy = posx, posy
@@ -13,10 +13,10 @@ class bug():
     self.mutability = mutability
 
   def indexMap(self):
-    map[self.posx][self.posy].append(self)
+    Map[self.posx][self.posy].append(self)
 
-map = util.create2DArray(10, 10, [])
+Map = util.create2DArray(10, 10, [])
 x = bug(1,1,1,1,1,1,1,1,1,1)
-x.indexMap
-util.print2DArray(map)
+x.indexMap()
+util.printMap(Map)
   
