@@ -15,7 +15,7 @@ class bug():
   def indexMap(self):
     Map[self.posx][self.posy].append(self)
 
-Map = util.create2DArray(10, 10)
+Map = util.create3DArray(10, 10, 1, "")
 x = bug(1,1,1,1,1,1,1,1,1,1)
 x.indexMap()
 util.printTable(Map)
