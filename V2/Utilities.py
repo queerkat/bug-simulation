@@ -19,6 +19,9 @@ def help():
 #quickly make a 2D array
 def create2DArray(column, row, initialVal=0):
     return [[initialVal] * column for i in range(row)]
+
+def create3DArray(column, row, branch, initialVal=0):
+    return [[[initialVal] * column for i in range(row)] for i in range(branch)]
 #print a 2D array
 def printTable(Arr):
     for i in range(len(Arr)):
