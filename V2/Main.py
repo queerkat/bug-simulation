@@ -18,5 +18,5 @@ class bug():
 Map = util.create2DArray(10, 10, [])
 x = bug(1,1,1,1,1,1,1,1,1,1)
 x.indexMap()
-util.printMap(Map)
+util.printTable(Map)
   
