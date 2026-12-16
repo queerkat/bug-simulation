@@ -13,5 +13,10 @@ class bug():
     self.mutability = mutability
 
   def indexMap(self):
-    map[
+    map[self.posx][self.posy].append(self)
+
+map = util.create2DArray(10, 10, [])
+x = bug(1,1,1,1,1,1,1,1,1,1)
+x.indexMap
+util.print2DArray(map)
   
