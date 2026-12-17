@@ -1,4 +1,4 @@
-import tkinter as tk, tkinter.ttk as ttk, statistics as stats
+import tkinter as tk, tkinter.ttk as ttk, statistics as stats, random
 #help function to print all of the functions in the program
 def help():
     print("--------------------")
@@ -82,7 +82,7 @@ def saveMyInput(input_type, prompt):
     a = False
     while not a:
         x = input(prompt)
-        if type(x) == intput_type:
+        if type(x) == input_type:
             a = True
             return x
 #perfect cube roots (excercise)
@@ -118,7 +118,7 @@ class Queue(Container):
     def remove(self):
         return self.List.pop(0)
 #average of numbers using *args
-  def average(*args):
+def average(*args):
     total = 0
     for i in args:
         total += i
